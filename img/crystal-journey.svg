@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128">
+  <title>Crystal journey</title>
+  <defs>
+    <linearGradient id="quartz" x1="34" y1="26" x2="53" y2="122" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00cddc"/>
+      <stop offset=".48" stop-color="#008ff5"/>
+      <stop offset="1" stop-color="#2242ba"/>
+    </linearGradient>
+    <linearGradient id="shadow" x1="91" y1="36" x2="60" y2="124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#126eec"/>
+      <stop offset="1" stop-color="#191574"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2=".4" y2="1">
+      <stop stop-color="#74f6e2"/>
+      <stop offset="1" stop-color="#22d1e0"/>
+    </linearGradient>
+    <linearGradient id="indigo" x1="119" y1="59" x2="82" y2="115" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5854f1"/>
+      <stop offset="1" stop-color="#262093"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset=".45" stop-color="#fff"/>
+      <stop offset="1" stop-color="#bcf5ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#quartz)" d="M70 3 93 35 91 56 119 42 124 73 104 102 60 124 20 104 4 69 9 39 35 51 34 31Z"/>
+  <path fill="url(#shadow)" d="M93 35 91 56 60 124 62 43Z"/>
+  <path fill="url(#ice)" d="M70 3 62 43 34 31Z"/>
+  <path fill="#1ba3f1" d="M70 3 93 35 62 43Z"/>
+  <path fill="#1448b7" d="M9 39 35 51 60 124 23 66Z"/>
+  <path fill="url(#ice)" d="M9 39 35 51 23 66Z"/>
+  <path fill="#00b5c9" d="M9 39 23 66 4 69Z"/>
+  <path fill="#188cfa" d="M119 42 124 73 103 68Z"/>
+  <path fill="url(#ice)" d="M119 42 103 68 91 56Z"/>
+  <path fill="url(#indigo)" d="M124 73 104 102 60 124 67 98 103 68Z"/>
+  <path fill="url(#trail)" d="M62 61C43 74 88 71 88 88 88 101 64 106 60 124L36 112C45 97 76 96 76 87 76 78 27 76 62 61Z"/>
+  <path fill="#fff" d="M62 28C64 39 66 41 77 43 66 45 64 47 62 58 60 47 58 45 47 43 58 41 60 39 62 28Z"/>
+</svg>

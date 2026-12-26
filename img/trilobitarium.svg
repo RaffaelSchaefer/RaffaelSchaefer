@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="10 10 108 108">
+  <title>Trilobitarium · Trilobit</title>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="14" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb452"/>
+      <stop offset=".46" stop-color="#ff8124"/>
+      <stop offset="1" stop-color="#eb590b"/>
+    </linearGradient>
+    <linearGradient id="axis" x1="0" y1="20" x2="0" y2="103" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffdfa1"/>
+      <stop offset="1" stop-color="#ff942c"/>
+    </linearGradient>
+    <g id="pleura" fill="url(#shell)">
+      <path d="M50 50C41 50 35 52 30 56L30 64Q38 58 51 58Z"/>
+      <path d="M51 62Q37 62 31 69L32 76Q39 70 52 70Z"/>
+      <path d="M52 74Q40 74 34 81L37 88Q43 82 53 82Z"/>
+      <path d="M54 86Q45 86 39 92L44 99Q48 95 56 94Z"/>
+    </g>
+  </defs>
+  <!-- Head shield and genal spines -->
+  <path fill="url(#shell)" fill-rule="evenodd" d="M64 13C38 13 19 30 19 59Q19 70 22 74Q24 47 50 46C46 29 53 20 64 20C75 20 82 29 78 46Q104 47 106 74Q109 70 109 59C109 30 90 13 64 13Z
+      M42 31Q35 33 33 41Q32 46 37 44Q43 41 45 34Q45 30 42 31Z
+      M86 31Q93 33 95 41Q96 46 91 44Q85 41 83 34Q83 30 86 31Z"/>
+  <use xlink:href="#pleura"/>
+  <use xlink:href="#pleura" transform="translate(128 0) scale(-1 1)"/>
+  <!-- Tapered central lobe -->
+  <path fill="url(#axis)" d="M55 46C51 32 56 24 64 24C72 24 77 32 73 46Z
+      M55 50H73L72 58H56Z
+      M56 62H72L71 70H57Z
+      M57 74H71L70 82H58Z
+      M59 86H69L68 93Q64 98 60 93Z"/>
+  <path fill="url(#shell)" d="M47 103Q52 98 58 98Q64 104 70 98Q76 98 81 103Q64 126 47 103Z"/>
+</svg>
